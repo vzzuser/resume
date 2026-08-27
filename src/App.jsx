@@ -5,6 +5,7 @@ import { resumeData as initialData } from './data';
 import EditorPanel from './EditorPanel';
 import { useState, useEffect } from 'react';
 import './index.css';
+import './App.css';
 
 const Template1 = React.forwardRef((props, ref) => (
   <div className="resume-a4" ref={ref}>
@@ -1051,8 +1052,8 @@ function App() {
             <div className="resume-wrapper" key={i}>
               <div className="resume-actions">
                 <h2 className="resume-title">Template {i + 1}</h2>
-                <button className="btn-download" onClick={() => downloadImage(refs[i], `resume-t${i + 1}.png`)}>
-                  <Download size={16} /> ดาวน์โหลด
+                <button className="btn-download" onClick={() => downloadImage(refs[i], `resume-t${i + 1}.png`)} title="ดาวน์โหลด">
+                  <Download size={20} />
                 </button>
               </div>
               <div className="resume-preview-box">
