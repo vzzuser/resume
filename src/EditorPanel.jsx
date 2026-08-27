@@ -100,6 +100,35 @@ const EditorPanel = ({ data, setData }) => {
       </div>
 
       <div className="editor-content">
+
+        <div className="editor-card">
+          <h3 className="section-title">โทนสี (Color Theme)</h3>
+          <div style={{ display: 'flex', gap: '10px' }}>
+            {[
+              { id: 'emerald', color: '#10b981' },
+              { id: 'blue', color: '#3b82f6' },
+              { id: 'purple', color: '#8b5cf6' },
+              { id: 'rose', color: '#f43f5e' },
+              { id: 'slate', color: '#64748b' },
+            ].map(theme => (
+              <button
+                key={theme.id}
+                onClick={() => handleChange('themeColor', theme.id)}
+                style={{
+                  width: '30px',
+                  height: '30px',
+                  borderRadius: '50%',
+                  backgroundColor: theme.color,
+                  border: data.themeColor === theme.id || (!data.themeColor && theme.id === 'emerald') ? '3px solid #1e293b' : 'none',
+                  cursor: 'pointer',
+                  boxShadow: '0 2px 4px rgba(0,0,0,0.1)'
+                }}
+                title={theme.id}
+              />
+            ))}
+          </div>
+        </div>
+
         <div className="editor-card profile-upload-card">
           <div className="profile-image-preview">
             <img src={data.profileImage || '/profile.jpg'} alt="Profile" />

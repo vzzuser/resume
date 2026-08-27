@@ -989,6 +989,44 @@ const Template16 = React.forwardRef((props, ref) => (
 ));
 
 
+const themes = {
+  emerald: {
+    '--primary-green': '#064e3b',
+    '--secondary-green': '#047857',
+    '--accent-green': '#10b981',
+    '--primary-teal': '#0f766e',
+    '--secondary-teal': '#14b8a6',
+  },
+  blue: {
+    '--primary-green': '#1e3a8a',
+    '--secondary-green': '#1d4ed8',
+    '--accent-green': '#3b82f6',
+    '--primary-teal': '#312e81',
+    '--secondary-teal': '#4338ca',
+  },
+  purple: {
+    '--primary-green': '#4c1d95',
+    '--secondary-green': '#6d28d9',
+    '--accent-green': '#8b5cf6',
+    '--primary-teal': '#701a75',
+    '--secondary-teal': '#a21caf',
+  },
+  rose: {
+    '--primary-green': '#881337',
+    '--secondary-green': '#be123c',
+    '--accent-green': '#f43f5e',
+    '--primary-teal': '#831843',
+    '--secondary-teal': '#be185d',
+  },
+  slate: {
+    '--primary-green': '#0f172a',
+    '--secondary-green': '#334155',
+    '--accent-green': '#64748b',
+    '--primary-teal': '#1e293b',
+    '--secondary-teal': '#475569',
+  }
+};
+
 function App() {
   // Load data from localStorage or fallback to initialData
   const [data, setData] = useState(() => {
@@ -1057,7 +1095,7 @@ function App() {
                 </button>
               </div>
               <div className="resume-preview-box">
-                <div className="resume-scale-wrapper"><Template ref={refs[i]} data={data} /></div>
+                <div className="resume-scale-wrapper" style={themes[data.themeColor || 'emerald']}><Template ref={refs[i]} data={data} /></div>
               </div>
             </div>
           ))}
