@@ -71,6 +71,18 @@ const EditorPanel = ({ data, setData }) => {
     });
   };
 
+  
+  const handleImageUpload = (e) => {
+    const file = e.target.files[0];
+    if (file) {
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        setData((prev) => ({ ...prev, profileImage: reader.result }));
+      };
+      reader.readAsDataURL(file);
+    }
+  };
+
   const resetData = () => {
     if(confirm('ต้องการล้างข้อมูลที่แก้ไว้ และกลับไปใช้ข้อมูลเริ่มต้นหรือไม่?')) {
       setData(initialData);
@@ -86,6 +98,17 @@ const EditorPanel = ({ data, setData }) => {
           style={{ background: '#f1f5f9', border: 'none', padding: '5px 10px', borderRadius: '5px', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '5px', fontSize: '12px' }}>
           <RotateCcw size={14} /> คืนค่าเดิม
         </button>
+      </div>
+
+      
+      <div className="form-group" style={{ marginBottom: '15px' }}>
+        <label style={labelStyle}>รูปโปรไฟล์ (Profile Image)</label>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '15px' }}>
+          <div style={{ width: '60px', height: '60px', borderRadius: '50%', overflow: 'hidden', border: '1px solid #cbd5e1' }}>
+            <img src={data.profileImage || '/profile.jpg'} alt="Profile" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          </div>
+          <input type="file" accept="image/*" onChange={handleImageUpload} style={{ fontSize: '12px' }} />
+        </div>
       </div>
 
       <div className="form-group" style={{ marginBottom: '15px' }}>

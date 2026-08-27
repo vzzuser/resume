@@ -12,7 +12,7 @@ const Template1 = React.forwardRef((props, ref) => (
       
       <div className="t1-header">
         <div className="t1-header-left">
-          <img src="/profile.jpg" alt="Profile" className="t1-img" />
+          <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t1-img" />
           <div>
             <div className="t1-name">{props.data.name}</div>
             <div className="t1-job">{props.data.jobTitle}</div>
@@ -87,7 +87,7 @@ const Template2 = React.forwardRef((props, ref) => (
       
       <div className="t2-left">
         <div className="t2-img-container">
-          <img src="/profile.jpg" alt="Profile" className="t2-img" />
+          <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t2-img" />
         </div>
         
         <div className="t2-left-title"><Contact size={16} /> ข้อมูลติดต่อ</div>
@@ -149,7 +149,7 @@ const Template3 = React.forwardRef((props, ref) => (
     <div className="t3-container">
       
       <div className="t3-header">
-        <img src="/profile.jpg" alt="Profile" className="t3-img" />
+        <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t3-img" />
         <div>
           <div className="t3-name">{props.data.name}</div>
           <div className="t3-job">{props.data.jobTitle}</div>
@@ -214,7 +214,7 @@ const Template4 = React.forwardRef((props, ref) => (
           <div className="t4-name">{props.data.name}</div>
           <div className="t4-job">{props.data.jobTitle}</div>
         </div>
-        <img src="/profile.jpg" alt="Profile" className="t4-img" />
+        <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t4-img" />
       </div>
 
       <div className="t4-contact-bar">
@@ -278,7 +278,7 @@ const Template5 = React.forwardRef((props, ref) => (
             {props.data.contact.phone} &bull; {props.data.contact.email} <br/> {props.data.contact.address}
           </div>
         </div>
-        <img src="/profile.jpg" alt="Profile" className="t5-img" />
+        <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t5-img" />
       </div>
 
       <div className="t5-section">
@@ -332,7 +332,7 @@ const Template6 = React.forwardRef((props, ref) => (
   <div className="resume-a4" ref={ref}>
     <div className="t6-container">
       <div className="t6-left">
-        <img src="/profile.jpg" alt="Profile" className="t6-img" />
+        <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t6-img" />
         <div className="t6-name">{props.data.name}</div>
         <div className="t6-job">{props.data.jobTitle}</div>
         
@@ -395,7 +395,7 @@ const Template7 = React.forwardRef((props, ref) => (
   <div className="resume-a4" ref={ref}>
     <div className="t7-container">
       <div className="t7-header">
-        <img src="/profile.jpg" alt="Profile" className="t7-img" />
+        <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t7-img" />
         <div className="t7-name">{props.data.name}</div>
         <div className="t7-job">{props.data.jobTitle}</div>
       </div>
@@ -472,7 +472,7 @@ const Template8 = React.forwardRef((props, ref) => (
       
       <div className="t8-content">
         <div className="t8-header">
-          <img src="/profile.jpg" alt="Profile" className="t8-img" />
+          <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t8-img" />
           <div className="t8-header-text">
             <div className="t8-name">{props.data.name}</div>
             <div className="t8-job">{props.data.jobTitle}</div>
@@ -538,7 +538,7 @@ const Template9 = React.forwardRef((props, ref) => (
     <div className="t9-container">
       <div className="t9-header-bg">
         <div className="t9-header-content">
-          <img src="/profile.jpg" alt="Profile" className="t9-img" />
+          <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t9-img" />
           <div>
             <div className="t9-name">{props.data.name}</div>
             <div className="t9-job">{props.data.jobTitle}</div>
@@ -603,7 +603,7 @@ const Template10 = React.forwardRef((props, ref) => (
         <div className="t10-tape"></div>
         <div className="t10-header">
           <div className="t10-img-box">
-            <img src="/profile.jpg" alt="Profile" className="t10-img" />
+            <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t10-img" />
             <div className="t10-img-tape"></div>
           </div>
           <div>
@@ -657,7 +657,7 @@ const Template11 = React.forwardRef((props, ref) => (
     <div className="t11-container">
       <div className="t11-sidebar">
         <div className="t11-sidebar-top">
-          <img src="/profile.jpg" alt="Profile" className="t11-img" />
+          <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t11-img" />
           <div className="t11-section-title" style={{color:'white'}}>CONTACT</div>
           <div className="t11-contact-item"><Phone size={14} /> {props.data.contact.phone}</div>
           <div className="t11-contact-item"><Mail size={14} /> <span style={{wordBreak:'break-all'}}>{props.data.contact.email}</span></div>
@@ -718,7 +718,7 @@ const Template12 = React.forwardRef((props, ref) => (
           <div className="t12-job">{props.data.jobTitle}</div>
         </div>
         <div className="t12-img-box">
-          <img src="/profile.jpg" alt="Profile" className="t12-img" />
+          <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t12-img" />
         </div>
       </div>
 
@@ -773,7 +773,7 @@ const Template13 = React.forwardRef((props, ref) => (
       <div className="t13-sidebar">
         <div className="t13-sidebar-vertical">RESUME</div>
         <div className="t13-sidebar-content">
-          <img src="/profile.jpg" alt="Profile" className="t13-img" />
+          <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t13-img" />
           <div className="t13-section-title">ข้อมูลติดต่อ</div>
           <div className="t13-contact-item">{props.data.contact.phone} <Phone size={12} /></div>
           <div className="t13-contact-item">{props.data.contact.email} <Mail size={12} /></div>
@@ -830,7 +830,7 @@ const Template14 = React.forwardRef((props, ref) => (
           <div className="t14-signature">{props.data.nameEn}</div>
         </div>
         <div className="t14-img-box">
-          <img src="/profile.jpg" alt="Profile" className="t14-img" />
+          <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t14-img" />
           <div className="t14-img-bg"></div>
         </div>
       </div>
@@ -878,7 +878,7 @@ const Template15 = React.forwardRef((props, ref) => (
   <div className="resume-a4" ref={ref}>
     <div className="t15-container">
       <div className="t15-left">
-        <img src="/profile.jpg" alt="Profile" className="t15-img" />
+        <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t15-img" />
         <div className="t15-left-name">{props.data.name}</div>
         <div className="t15-left-job">{props.data.jobTitle}</div>
 
@@ -942,7 +942,7 @@ const Template16 = React.forwardRef((props, ref) => (
           <div className="t16-contact-item"><Phone size={14} /> {props.data.contact.phone}</div>
           <div className="t16-contact-item"><Mail size={14} /> {props.data.contact.email}</div>
         </div>
-        <img src="/profile.jpg" alt="Profile" className="t16-img" />
+        <img src={props.data.profileImage || '/profile.jpg'} alt="Profile" className="t16-img" />
       </div>
 
       <div className="t16-body">
